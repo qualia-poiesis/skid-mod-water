@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 69824,
-    "path": "\\\\?\\C:\\github\\poiesis\\skid-mod-water\\dist\\skid-mod-water.10d",
+    "path": "\\/?/<workspace>/poiesis/skid-mod-water/dist/skid-mod-water.10d",
     "sha256": "c0b32a169fa51695d10bf38fba1e5fec0a01cdaf77784b50a6eeb59d2eecd114"
   },
   "textures": {
