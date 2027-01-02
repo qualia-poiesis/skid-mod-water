@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 77056,
-    "path": "\\\\?\\C:\\github\\poiesis\\skid-mod-water\\dist\\skid-mod-water.10d",
+    "path": "skid-mod-water/dist/skid-mod-water.10d",
     "sha256": "c4799afc99d9bf94b0ce339cb61243b2a697a17db08fb080e0329da8aa8edbfb"
   },
   "textures": {
     "asset_key": "outputs/skid-mod-water.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\skid-mod-water\\dist\\skid-mod-water.hmc",
+    "hmc_path": "skid-mod-water/dist/skid-mod-water.hmc",
     "hmc_sha256": "69d25b53a12f0727bdb059a5c5f88cc31d2379d6fde0f2378845cccece069953",
     "requested": 0,
     "resident": 0
